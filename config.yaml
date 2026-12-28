@@ -30,11 +30,11 @@ datasets:
     format: coco
     raw_dir: data/raw/safety
     processed_dir: data/processed/safety
-    manifest_dir: data/manifests/safety
-    target_size: 4000
+    target_size: 3500
     split_parts:
       train: 8
       valid: 1
       test: 1
     preview_per_class: 3
     max_bbox_clip_px: 1
+    phash_max_bits: 8

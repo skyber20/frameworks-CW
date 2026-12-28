@@ -11,7 +11,9 @@
 
 ## Запуск
 
-Нужен Python 3.12 или новее. Из корня проекта:
+Нужен Python 3.12 или новее. Для анализа используем pandas, NumPy, SciPy и scikit-learn. Снимки обрабатываем в OpenCV, графики строим в Matplotlib и seaborn.
+
+Запустите Jupyter из корня проекта.
 
 ```bash
 python3 -m venv .venv
@@ -20,7 +22,11 @@ python -m pip install -e .
 python -m jupyter lab
 ```
 
-Откройте нужный ноутбук и выполните ячейки по порядку.
+Откройте нужный ноутбук и выполните ячейки по порядку. Размеры выборок, доли и seed заданы в [config.yaml](config.yaml).
 
 - [reviews.ipynb](notebooks/reviews.ipynb) готовит 3 000 отзывов для классификации тональности, по 1 000 на класс. В train 1 800 записей, в validation и test по 600. Выборки сохраняются в `data/processed/reviews/`.
-- [helmets.ipynb](notebooks/helmets.ipynb) отбирает 4 000 фотографий с 10 631 рамкой классов `Helmet`, `No-Helmet` и `Person`. В train 3 200 фото, в valid и test по 400. Список фото и рамки формируются в ноутбуке.
+- [helmets.ipynb](notebooks/helmets.ipynb) отбирает 3 500 фотографий с 18 957 рамками классов `Helmet`, `No-Helmet` и `Person`. В train 2 800 фото, в valid и test по 350. Список фото и рамки сохраняются в `data/processed/safety/images.csv` и `boxes.csv`. Оригиналы остаются в `data/raw/safety/`.
+
+Для фото используйте разбиение из столбца `split`. Столбец `source_split` указывает папку с исходным файлом. При кросс-валидации оставляйте фото с `train_only=True` в обучении на каждом разбиении. Для генерации новых примеров используйте только train.
+
+Для сверки разметки в конце ноутбуков положите JSON двух аннотаторов из Label Studio в `data/label-studio/`. Для EDA эти файлы не нужны.

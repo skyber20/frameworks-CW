@@ -2,11 +2,6 @@ seed: 42
 
 datasets:
   reviews:
-    source_url: https://huggingface.co/datasets/ai-forever/ru-reviews-classification
-    repo_id: ai-forever/ru-reviews-classification
-    revision: 0f67d914f396ce22917dc6463ec619799b3b08d2
-    license_declared: Apache-2.0
-    format: jsonl
     raw_dir: data/raw/reviews
     processed_dir: data/processed/reviews
     target_size: 3000
@@ -21,15 +16,9 @@ datasets:
     preview_per_class: 2
 
   safety:
-    source_url: https://universe.roboflow.com/constructionsatefy/bac_hien_construction_safety_2024
-    version_url: https://universe.roboflow.com/constructionsatefy/bac_hien_construction_safety_2024/dataset/8
-    workspace: constructionsatefy
-    project: bac_hien_construction_safety_2024
-    version: 8
-    license_declared: CC-BY-4.0
-    format: coco
     raw_dir: data/raw/safety
     processed_dir: data/processed/safety
+    manual_archive: data/collected/safety/helmets.zip
     target_size: 3500
     split_parts:
       train: 8
@@ -38,3 +27,43 @@ datasets:
     preview_per_class: 3
     max_bbox_clip_px: 1
     phash_max_bits: 8
+
+synthetic:
+  output: data/synthetic/helmets
+  people_weights: [0.4, 0.4, 0.2]
+  image_size: 640
+  head_width_range: [0.05, 0.14]
+
+training:
+  output: data/training/helmets
+  results: results/helmets
+  folds: 5
+  model: yolo26n.yaml
+  classes: [Helmet, No-Helmet, Person]
+  params:
+    device: mps
+    epochs: 20
+    patience: 3
+    imgsz: 512
+    batch: 16
+    nbs: 16
+    optimizer: AdamW
+    lr0: 0.001
+    momentum: 0.9
+    weight_decay: 0.0005
+    warmup_epochs: 1
+    warmup_bias_lr: 0
+    workers: 0
+    pretrained: false
+    amp: false
+    hsv_h: 0
+    hsv_s: 0
+    hsv_v: 0
+    fliplr: 0
+    translate: 0
+    scale: 0
+    mosaic: 0
+    close_mosaic: 0
+  test:
+    brightness: 0.7
+    blur_sigma: 1.5

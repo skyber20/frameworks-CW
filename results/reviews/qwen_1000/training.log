@@ -1,0 +1,44 @@
+NVIDIA GeForce RTX 4090 D mode cuda config 519a4a009d3282c93c8474dad5b969e75721736f83c485644de7cd857b6606ab
+fold_1  R   n=1435 F1(eval)=0.5983 updates=2.39s GPU=206.7 MiB
+fold_1  RH  n=1591 F1(eval)=0.5886 updates=2.44s GPU=206.7 MiB
+fold_1  RC  n=1591 F1(eval)=0.5893 updates=2.44s GPU=206.7 MiB
+fold_1  RHC n=1747 F1(eval)=0.5738 updates=2.78s GPU=206.7 MiB
+fold_1  RS  n=2234 F1(eval)=0.6294 updates=3.47s GPU=206.7 MiB
+fold_1  RHS n=2390 F1(eval)=0.6015 updates=3.71s GPU=206.7 MiB
+fold_2  R   n=1435 F1(eval)=0.6745 updates=2.21s GPU=206.7 MiB
+fold_2  RH  n=1591 F1(eval)=0.6310 updates=2.43s GPU=206.7 MiB
+fold_2  RC  n=1591 F1(eval)=0.6403 updates=2.49s GPU=206.7 MiB
+fold_2  RHC n=1747 F1(eval)=0.6679 updates=2.74s GPU=206.7 MiB
+fold_2  RS  n=2236 F1(eval)=0.6531 updates=3.43s GPU=206.7 MiB
+fold_2  RHS n=2392 F1(eval)=0.6554 updates=3.67s GPU=206.7 MiB
+fold_3  R   n=1435 F1(eval)=0.6396 updates=2.35s GPU=206.7 MiB
+fold_3  RH  n=1591 F1(eval)=0.6451 updates=2.38s GPU=206.7 MiB
+fold_3  RC  n=1591 F1(eval)=0.6568 updates=2.44s GPU=206.7 MiB
+fold_3  RHC n=1747 F1(eval)=0.6386 updates=2.74s GPU=206.7 MiB
+fold_3  RS  n=2242 F1(eval)=0.6556 updates=3.52s GPU=206.7 MiB
+fold_3  RHS n=2398 F1(eval)=0.6480 updates=3.77s GPU=206.7 MiB
+fold_4  R   n=1435 F1(eval)=0.6549 updates=2.32s GPU=206.7 MiB
+fold_4  RH  n=1591 F1(eval)=0.6277 updates=2.47s GPU=206.7 MiB
+fold_4  RC  n=1591 F1(eval)=0.6498 updates=2.46s GPU=206.7 MiB
+fold_4  RHC n=1747 F1(eval)=0.6545 updates=2.75s GPU=206.7 MiB
+fold_4  RS  n=2243 F1(eval)=0.6251 updates=3.59s GPU=206.7 MiB
+fold_4  RHS n=2399 F1(eval)=0.5945 updates=3.76s GPU=206.7 MiB
+fold_5  R   n=1436 F1(eval)=0.6373 updates=2.37s GPU=206.7 MiB
+fold_5  RH  n=1592 F1(eval)=0.6022 updates=2.49s GPU=206.7 MiB
+fold_5  RC  n=1592 F1(eval)=0.6195 updates=2.52s GPU=206.7 MiB
+fold_5  RHC n=1748 F1(eval)=0.6115 updates=2.72s GPU=206.7 MiB
+fold_5  RS  n=2221 F1(eval)=0.6053 updates=3.37s GPU=206.7 MiB
+fold_5  RHS n=2377 F1(eval)=0.5940 updates=3.64s GPU=206.7 MiB
+final   R   n=1794 F1(eval)=0.6351 updates=2.81s GPU=206.7 MiB
+final   RH  n=1950 F1(eval)=0.6069 updates=2.90s GPU=206.7 MiB
+final   RC  n=1950 F1(eval)=0.6179 updates=3.05s GPU=206.7 MiB
+final   RHC n=2106 F1(eval)=0.5956 updates=3.36s GPU=206.7 MiB
+final   RS  n=2794 F1(eval)=0.6168 updates=4.34s GPU=206.7 MiB
+final   RHS n=2950 F1(eval)=0.6256 updates=4.65s GPU=206.7 MiB
+R test F1 0.63403
+RH test F1 0.64577
+RC test F1 0.6466
+RHC test F1 0.62666
+RS test F1 0.60222
+RHS test F1 0.64143
+DONE 36

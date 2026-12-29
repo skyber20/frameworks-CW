@@ -1,0 +1,380 @@
+{
+  "version": "4.1",
+  "inputs": {
+    "data/processed/reviews/train.jsonl": "7041cb039700731ab59ddaffb13ceed31d31e1a5b10cb1192e91fa9de4042508",
+    "data/augmented/reviews_v4_1/train_synthetic.jsonl": "13140c7b1a5591c3171f2bfd248b0323e8535da25d0aa54cd7a1a87f05e3f493"
+  },
+  "seed": 42,
+  "python": "3.13.5",
+  "packages": {
+    "numpy": "2.5.1",
+    "pandas": "3.0.3",
+    "scikit-learn": "1.9.0",
+    "scipy": "1.18.0",
+    "matplotlib": "3.11.0",
+    "threadpoolctl": "3.6.0",
+    "joblib": "1.5.3",
+    "ipython": "9.5.0",
+    "ipykernel": "6.30.1",
+    "nbformat": "5.10.4",
+    "umap-learn": "0.6.1",
+    "numba": "0.68.1",
+    "llvmlite": "0.50.0",
+    "pynndescent": "0.8.2",
+    "tqdm": "4.68.4"
+  },
+  "train": 1800,
+  "synthetic": 3000,
+  "distinct_texts": 3000,
+  "distinct_normalized": 2992,
+  "character_model": {
+    "order": 5,
+    "alpha": 5.0,
+    "alphabet": " абвгдеёжзийклмнопрстуфхцчшщъыьэюя0,.!?-():;#",
+    "folds": [
+      {
+        "fold": 1,
+        "fit": 1440,
+        "test": 360
+      },
+      {
+        "fold": 2,
+        "fit": 1440,
+        "test": 360
+      },
+      {
+        "fold": 3,
+        "fit": 1440,
+        "test": 360
+      },
+      {
+        "fold": 4,
+        "fit": 1440,
+        "test": 360
+      },
+      {
+        "fold": 5,
+        "fit": 1440,
+        "test": 360
+      }
+    ],
+    "real": "out of fold, one score per train row",
+    "paired": "same fold as excluded original",
+    "tpro": "average NLL over eligible folds, count symbols once",
+    "weighting": "per character with EOS",
+    "extra_pair_exclusions": [
+      {
+        "id": "v4_64244_back_translation",
+        "fold": 3,
+        "source_id": "64244",
+        "excluded": [
+          "73045"
+        ]
+      }
+    ],
+    "free_n_models": {
+      "5": 2249,
+      "1": 1
+    }
+  },
+  "by_method": {
+    "tpro": {
+      "n_real": 1800,
+      "n_synthetic": 2250,
+      "real_symbols": 223231,
+      "synthetic_symbols": 173071,
+      "real_ppl": 4.476890657826332,
+      "synthetic_ppl": 5.734324287770077,
+      "change_pct": 28.08720886996752
+    },
+    "synonym": {
+      "n_real": 1800,
+      "n_synthetic": 375,
+      "real_symbols": 223231,
+      "synthetic_symbols": 55029,
+      "real_ppl": 4.476890657826332,
+      "synthetic_ppl": 4.660791214261561,
+      "change_pct": 4.107774133677822
+    },
+    "back_translation": {
+      "n_real": 1800,
+      "n_synthetic": 375,
+      "real_symbols": 223231,
+      "synthetic_symbols": 31756,
+      "real_ppl": 4.476890657826332,
+      "synthetic_ppl": 5.242886243589634,
+      "change_pct": 17.10999093587906
+    },
+    "all": {
+      "n_real": 1800,
+      "n_synthetic": 3000,
+      "real_symbols": 223231,
+      "synthetic_symbols": 259856,
+      "real_ppl": 4.476890657826332,
+      "synthetic_ppl": 5.428291293343397,
+      "change_pct": 21.25137083376969
+    }
+  },
+  "by_label": {
+    "negative": {
+      "n_real": 600,
+      "n_synthetic": 1000,
+      "real_symbols": 84375,
+      "synthetic_symbols": 88481,
+      "real_ppl": 4.5782561206203995,
+      "synthetic_ppl": 5.419282713898312,
+      "change_pct": 18.370020617456074
+    },
+    "neutral": {
+      "n_real": 600,
+      "n_synthetic": 1000,
+      "real_symbols": 72404,
+      "synthetic_symbols": 86185,
+      "real_ppl": 4.614293107908301,
+      "synthetic_ppl": 4.965894512930835,
+      "change_pct": 7.619832481381272
+    },
+    "positive": {
+      "n_real": 600,
+      "n_synthetic": 1000,
+      "real_symbols": 66452,
+      "synthetic_symbols": 85190,
+      "real_ppl": 4.21042269797286,
+      "synthetic_ppl": 5.950173216501923,
+      "change_pct": 41.32009167076453
+    },
+    "all": {
+      "n_real": 1800,
+      "n_synthetic": 3000,
+      "real_symbols": 223231,
+      "synthetic_symbols": 259856,
+      "real_ppl": 4.476890657826332,
+      "synthetic_ppl": 5.428291293343397,
+      "change_pct": 21.25137083376969
+    }
+  },
+  "paired": {
+    "synonym": {
+      "pairs": 375,
+      "sources": 375,
+      "real_ppl": 4.43960522708852,
+      "synthetic_ppl": 4.660791214261561,
+      "change_pct": 4.982109351152708
+    },
+    "back_translation": {
+      "pairs": 375,
+      "sources": 375,
+      "real_ppl": 4.42479659881655,
+      "synthetic_ppl": 5.242886243589634,
+      "change_pct": 18.488751437566407
+    },
+    "paired": {
+      "pairs": 750,
+      "sources": 674,
+      "real_ppl": 4.433327309808551,
+      "synthetic_ppl": 4.865885567121673,
+      "change_pct": 9.756966429167214
+    }
+  },
+  "by_method_and_label": [
+    {
+      "method": "tpro",
+      "label_text": "negative",
+      "n_real": 600,
+      "n_synthetic": 750,
+      "real_symbols": 84375,
+      "synthetic_symbols": 56949,
+      "real_ppl": 4.5782561206203995,
+      "synthetic_ppl": 5.70853914172582,
+      "change_pct": 24.688068804509268
+    },
+    {
+      "method": "tpro",
+      "label_text": "neutral",
+      "n_real": 600,
+      "n_synthetic": 750,
+      "real_symbols": 72404,
+      "synthetic_symbols": 57374,
+      "real_ppl": 4.614293107908301,
+      "synthetic_ppl": 4.942300599189934,
+      "change_pct": 7.108510092682896
+    },
+    {
+      "method": "tpro",
+      "label_text": "positive",
+      "n_real": 600,
+      "n_synthetic": 750,
+      "real_symbols": 66452,
+      "synthetic_symbols": 58748,
+      "real_ppl": 4.21042269797286,
+      "synthetic_ppl": 6.659212952874798,
+      "change_pct": 58.16019983173961
+    },
+    {
+      "method": "synonym",
+      "label_text": "negative",
+      "n_real": 600,
+      "n_synthetic": 125,
+      "real_symbols": 84375,
+      "synthetic_symbols": 18432,
+      "real_ppl": 4.5782561206203995,
+      "synthetic_ppl": 4.697117489398986,
+      "change_pct": 2.5962149265358114
+    },
+    {
+      "method": "synonym",
+      "label_text": "neutral",
+      "n_real": 600,
+      "n_synthetic": 125,
+      "real_symbols": 72404,
+      "synthetic_symbols": 18569,
+      "real_ppl": 4.614293107908301,
+      "synthetic_ppl": 4.805452016655216,
+      "change_pct": 4.142756090186239
+    },
+    {
+      "method": "synonym",
+      "label_text": "positive",
+      "n_real": 600,
+      "n_synthetic": 125,
+      "real_symbols": 66452,
+      "synthetic_symbols": 18028,
+      "real_ppl": 4.21042269797286,
+      "synthetic_ppl": 4.4806328812422755,
+      "change_pct": 6.417649786077528
+    },
+    {
+      "method": "back_translation",
+      "label_text": "negative",
+      "n_real": 600,
+      "n_synthetic": 125,
+      "real_symbols": 84375,
+      "synthetic_symbols": 13100,
+      "real_ppl": 4.5782561206203995,
+      "synthetic_ppl": 5.2863728341995335,
+      "change_pct": 15.466952807419098
+    },
+    {
+      "method": "back_translation",
+      "label_text": "neutral",
+      "n_real": 600,
+      "n_synthetic": 125,
+      "real_symbols": 72404,
+      "synthetic_symbols": 10242,
+      "real_ppl": 4.614293107908301,
+      "synthetic_ppl": 5.413069094291704,
+      "change_pct": 17.310906951584947
+    },
+    {
+      "method": "back_translation",
+      "label_text": "positive",
+      "n_real": 600,
+      "n_synthetic": 125,
+      "real_symbols": 66452,
+      "synthetic_symbols": 8414,
+      "real_ppl": 4.21042269797286,
+      "synthetic_ppl": 4.978494221913244,
+      "change_pct": 18.24214761881693
+    }
+  ],
+  "tfidf": {
+    "analyzer": "char_wb",
+    "ngram_range": [
+      3,
+      5
+    ],
+    "min_df": 2,
+    "sublinear_tf": true,
+    "norm": "l2",
+    "dimensions": [
+      4800,
+      38230
+    ],
+    "empty_ids": [
+      "10969"
+    ]
+  },
+  "projection": {
+    "svd": 50,
+    "svd_explained": 0.2162184442893769,
+    "tsne": {
+      "n_components": 2,
+      "perplexity": 35,
+      "init": "pca",
+      "learning_rate": "auto",
+      "max_iter": 800,
+      "random_state": 42
+    },
+    "umap": {
+      "n_components": 2,
+      "n_neighbors": 15,
+      "min_dist": 0.1,
+      "n_epochs": 500,
+      "metric": "cosine",
+      "init": "spectral",
+      "random_state": 42,
+      "transform_seed": 42,
+      "n_jobs": 1,
+      "compatibility_layout": true
+    },
+    "n_points": 4800
+  },
+  "neighbors": {
+    "k": 15,
+    "metric": "cosine",
+    "space": "50-dimensional normalized SVD",
+    "n": 4799,
+    "composition": {
+      "train": {
+        "train": 0.635686492495831,
+        "tpro": 0.11736149712803409,
+        "synonym": 0.10876412821938113,
+        "back_translation": 0.13818788215675376
+      },
+      "tpro": {
+        "train": 0.0709925925925926,
+        "tpro": 0.9065185185185185,
+        "synonym": 0.007792592592592593,
+        "back_translation": 0.014696296296296298
+      },
+      "synonym": {
+        "train": 0.5836444444444444,
+        "tpro": 0.07644444444444445,
+        "synonym": 0.22826666666666665,
+        "back_translation": 0.11164444444444445
+      },
+      "back_translation": {
+        "train": 0.6094222222222222,
+        "tpro": 0.12533333333333332,
+        "synonym": 0.0912,
+        "back_translation": 0.17404444444444445
+      }
+    }
+  },
+  "lengths": {
+    "train": {
+      "texts": 1800,
+      "mean_words": 19.407222222222224,
+      "median_words": 13.0,
+      "em_dash_share": 0.0011111111111111111
+    },
+    "tpro": {
+      "texts": 2250,
+      "mean_words": 12.085777777777778,
+      "median_words": 9.0,
+      "em_dash_share": 0.5106666666666667
+    },
+    "synonym": {
+      "texts": 375,
+      "mean_words": 22.728,
+      "median_words": 16.0,
+      "em_dash_share": 0.0
+    },
+    "back_translation": {
+      "texts": 375,
+      "mean_words": 13.474666666666666,
+      "median_words": 10.0,
+      "em_dash_share": 0.0
+    }
+  }
+}

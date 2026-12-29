@@ -1,0 +1,16 @@
+# Оценка отзывов v4.1 в Jupyter, Python 3.13.5
+numpy==2.5.1
+pandas==3.0.3
+scikit-learn==1.9.0
+scipy==1.18.0
+matplotlib==3.11.0
+threadpoolctl==3.6.0
+joblib==1.5.3
+ipykernel==6.30.1
+ipython==9.5.0
+nbformat==5.10.4
+umap-learn==0.6.1
+numba==0.68.1
+llvmlite==0.50.0
+pynndescent==0.8.2
+tqdm==4.68.4

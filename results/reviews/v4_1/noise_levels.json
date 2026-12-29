@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "eligible": 7309,
+  "levels": {
+    "0": {
+      "words": 0,
+      "reviews": 0
+    },
+    "5": {
+      "words": 365,
+      "reviews": 247
+    },
+    "10": {
+      "words": 731,
+      "reviews": 365
+    },
+    "20": {
+      "words": 1462,
+      "reviews": 485
+    }
+  }
+}

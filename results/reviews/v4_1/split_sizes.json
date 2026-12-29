@@ -1,0 +1,321 @@
+{
+  "counts": {
+    "R": {
+      "negative": 595,
+      "neutral": 599,
+      "positive": 600
+    },
+    "H": {
+      "negative": 56,
+      "neutral": 50,
+      "positive": 50
+    },
+    "S": {
+      "negative": 1000,
+      "neutral": 1000,
+      "positive": 1000
+    },
+    "validation": {
+      "negative": 200,
+      "neutral": 200,
+      "positive": 200
+    },
+    "test": {
+      "negative": 200,
+      "neutral": 200,
+      "positive": 200
+    }
+  },
+  "excluded_from_train": [
+    "13233",
+    "19590",
+    "2930",
+    "47401",
+    "5252",
+    "9406"
+  ],
+  "runs": {
+    "fold_1": {
+      "counts": {
+        "R": {
+          "negative": 476,
+          "neutral": 479,
+          "positive": 480
+        },
+        "H": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "S": {
+          "negative": 954,
+          "neutral": 951,
+          "positive": 948
+        },
+        "C": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "eval": {
+          "negative": 119,
+          "neutral": 120,
+          "positive": 120
+        }
+      },
+      "methods": {
+        "C": {
+          "tpro": 117,
+          "synonym": 19,
+          "back_translation": 20
+        },
+        "S": {
+          "tpro": 2249,
+          "synonym": 300,
+          "back_translation": 304
+        }
+      },
+      "sizes": {
+        "R": 1435,
+        "H": 156,
+        "C": 156,
+        "S": 2853
+      }
+    },
+    "fold_2": {
+      "counts": {
+        "R": {
+          "negative": 476,
+          "neutral": 479,
+          "positive": 480
+        },
+        "H": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "S": {
+          "negative": 947,
+          "neutral": 946,
+          "positive": 944
+        },
+        "C": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "eval": {
+          "negative": 119,
+          "neutral": 120,
+          "positive": 120
+        }
+      },
+      "methods": {
+        "C": {
+          "tpro": 117,
+          "synonym": 19,
+          "back_translation": 20
+        },
+        "S": {
+          "tpro": 2250,
+          "synonym": 295,
+          "back_translation": 292
+        }
+      },
+      "sizes": {
+        "R": 1435,
+        "H": 156,
+        "C": 156,
+        "S": 2837
+      }
+    },
+    "fold_3": {
+      "counts": {
+        "R": {
+          "negative": 476,
+          "neutral": 479,
+          "positive": 480
+        },
+        "H": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "S": {
+          "negative": 946,
+          "neutral": 948,
+          "positive": 947
+        },
+        "C": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "eval": {
+          "negative": 119,
+          "neutral": 120,
+          "positive": 120
+        }
+      },
+      "methods": {
+        "C": {
+          "tpro": 117,
+          "synonym": 19,
+          "back_translation": 20
+        },
+        "S": {
+          "tpro": 2250,
+          "synonym": 298,
+          "back_translation": 293
+        }
+      },
+      "sizes": {
+        "R": 1435,
+        "H": 156,
+        "C": 156,
+        "S": 2841
+      }
+    },
+    "fold_4": {
+      "counts": {
+        "R": {
+          "negative": 476,
+          "neutral": 479,
+          "positive": 480
+        },
+        "H": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "S": {
+          "negative": 943,
+          "neutral": 955,
+          "positive": 957
+        },
+        "C": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "eval": {
+          "negative": 119,
+          "neutral": 120,
+          "positive": 120
+        }
+      },
+      "methods": {
+        "C": {
+          "tpro": 117,
+          "synonym": 19,
+          "back_translation": 20
+        },
+        "S": {
+          "tpro": 2250,
+          "synonym": 303,
+          "back_translation": 302
+        }
+      },
+      "sizes": {
+        "R": 1435,
+        "H": 156,
+        "C": 156,
+        "S": 2855
+      }
+    },
+    "fold_5": {
+      "counts": {
+        "R": {
+          "negative": 476,
+          "neutral": 480,
+          "positive": 480
+        },
+        "H": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "S": {
+          "negative": 959,
+          "neutral": 950,
+          "positive": 954
+        },
+        "C": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "eval": {
+          "negative": 119,
+          "neutral": 119,
+          "positive": 120
+        }
+      },
+      "methods": {
+        "C": {
+          "tpro": 117,
+          "synonym": 19,
+          "back_translation": 20
+        },
+        "S": {
+          "tpro": 2250,
+          "synonym": 304,
+          "back_translation": 309
+        }
+      },
+      "sizes": {
+        "R": 1436,
+        "H": 156,
+        "C": 156,
+        "S": 2863
+      }
+    },
+    "final": {
+      "counts": {
+        "R": {
+          "negative": 595,
+          "neutral": 599,
+          "positive": 600
+        },
+        "H": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "S": {
+          "negative": 1000,
+          "neutral": 1000,
+          "positive": 1000
+        },
+        "C": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "eval": {
+          "negative": 200,
+          "neutral": 200,
+          "positive": 200
+        }
+      },
+      "methods": {
+        "C": {
+          "tpro": 117,
+          "synonym": 19,
+          "back_translation": 20
+        },
+        "S": {
+          "tpro": 2250,
+          "synonym": 375,
+          "back_translation": 375
+        }
+      },
+      "sizes": {
+        "R": 1794,
+        "H": 156,
+        "C": 156,
+        "S": 3000
+      }
+    }
+  }
+}

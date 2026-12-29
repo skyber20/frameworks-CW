@@ -1,0 +1,5 @@
+﻿method,pairs,original_median,synthetic_median,shorter,median_cosine,n_cosine,exact,normalized,any_train_normalized
+synonym,1000,109.0,111.0,296,0.90605777270451,1000,0,0,0
+back_translation,1000,80.0,61.0,713,0.3832181647524723,1000,0,9,12
+qwen,1000,87.0,92.5,309,0.5640063924601827,1000,3,8,9
+all,3000,89.0,86.0,1318,0.6004386646523832,3000,3,17,21

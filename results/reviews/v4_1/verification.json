@@ -1,0 +1,9 @@
+{
+  "fits": 36,
+  "checked_score_sets": 60,
+  "real_oof": 1794,
+  "common_initializations": true,
+  "checked_predictions_cpu": 14400,
+  "different_labels": 0,
+  "max_probability_error": 1.430511474609375e-06
+}

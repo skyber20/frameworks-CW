@@ -1,0 +1,297 @@
+{
+  "counts": {
+    "R": {
+      "negative": 595,
+      "neutral": 599,
+      "positive": 600
+    },
+    "H": {
+      "negative": 56,
+      "neutral": 50,
+      "positive": 50
+    },
+    "S": {
+      "negative": 325,
+      "neutral": 325,
+      "positive": 350
+    },
+    "validation": {
+      "negative": 200,
+      "neutral": 200,
+      "positive": 200
+    },
+    "test": {
+      "negative": 200,
+      "neutral": 200,
+      "positive": 200
+    }
+  },
+  "excluded_from_train": [
+    "13233",
+    "19590",
+    "2930",
+    "47401",
+    "5252",
+    "9406"
+  ],
+  "runs": {
+    "fold_1": {
+      "counts": {
+        "R": {
+          "negative": 476,
+          "neutral": 479,
+          "positive": 480
+        },
+        "H": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "S": {
+          "negative": 251,
+          "neutral": 258,
+          "positive": 290
+        },
+        "C": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "eval": {
+          "negative": 119,
+          "neutral": 120,
+          "positive": 120
+        }
+      },
+      "methods": {
+        "C": {
+          "qwen": 156
+        },
+        "S": {
+          "qwen": 799
+        }
+      },
+      "sizes": {
+        "R": 1435,
+        "H": 156,
+        "C": 156,
+        "S": 799
+      }
+    },
+    "fold_2": {
+      "counts": {
+        "R": {
+          "negative": 476,
+          "neutral": 479,
+          "positive": 480
+        },
+        "H": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "S": {
+          "negative": 260,
+          "neutral": 264,
+          "positive": 277
+        },
+        "C": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "eval": {
+          "negative": 119,
+          "neutral": 120,
+          "positive": 120
+        }
+      },
+      "methods": {
+        "C": {
+          "qwen": 156
+        },
+        "S": {
+          "qwen": 801
+        }
+      },
+      "sizes": {
+        "R": 1435,
+        "H": 156,
+        "C": 156,
+        "S": 801
+      }
+    },
+    "fold_3": {
+      "counts": {
+        "R": {
+          "negative": 476,
+          "neutral": 479,
+          "positive": 480
+        },
+        "H": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "S": {
+          "negative": 263,
+          "neutral": 265,
+          "positive": 279
+        },
+        "C": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "eval": {
+          "negative": 119,
+          "neutral": 120,
+          "positive": 120
+        }
+      },
+      "methods": {
+        "C": {
+          "qwen": 156
+        },
+        "S": {
+          "qwen": 807
+        }
+      },
+      "sizes": {
+        "R": 1435,
+        "H": 156,
+        "C": 156,
+        "S": 807
+      }
+    },
+    "fold_4": {
+      "counts": {
+        "R": {
+          "negative": 476,
+          "neutral": 479,
+          "positive": 480
+        },
+        "H": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "S": {
+          "negative": 267,
+          "neutral": 256,
+          "positive": 285
+        },
+        "C": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "eval": {
+          "negative": 119,
+          "neutral": 120,
+          "positive": 120
+        }
+      },
+      "methods": {
+        "C": {
+          "qwen": 156
+        },
+        "S": {
+          "qwen": 808
+        }
+      },
+      "sizes": {
+        "R": 1435,
+        "H": 156,
+        "C": 156,
+        "S": 808
+      }
+    },
+    "fold_5": {
+      "counts": {
+        "R": {
+          "negative": 476,
+          "neutral": 480,
+          "positive": 480
+        },
+        "H": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "S": {
+          "negative": 259,
+          "neutral": 257,
+          "positive": 269
+        },
+        "C": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "eval": {
+          "negative": 119,
+          "neutral": 119,
+          "positive": 120
+        }
+      },
+      "methods": {
+        "C": {
+          "qwen": 156
+        },
+        "S": {
+          "qwen": 785
+        }
+      },
+      "sizes": {
+        "R": 1436,
+        "H": 156,
+        "C": 156,
+        "S": 785
+      }
+    },
+    "final": {
+      "counts": {
+        "R": {
+          "negative": 595,
+          "neutral": 599,
+          "positive": 600
+        },
+        "H": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "S": {
+          "negative": 325,
+          "neutral": 325,
+          "positive": 350
+        },
+        "C": {
+          "negative": 56,
+          "neutral": 50,
+          "positive": 50
+        },
+        "eval": {
+          "negative": 200,
+          "neutral": 200,
+          "positive": 200
+        }
+      },
+      "methods": {
+        "C": {
+          "qwen": 156
+        },
+        "S": {
+          "qwen": 1000
+        }
+      },
+      "sizes": {
+        "R": 1794,
+        "H": 156,
+        "C": 156,
+        "S": 1000
+      }
+    }
+  }
+}
